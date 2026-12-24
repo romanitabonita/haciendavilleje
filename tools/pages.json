@@ -31,8 +31,7 @@
   ],
   "title": "Hacienda Villejé | Entretenimiento para todos",
   "description": "La hacienda Villejé es el escenario ideal para cualquier tipo de eventos familiares o profesionales: bodas, bautizos, XV años, conferencias, etc.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/galeria-lugares-con-encanto/",
@@ -55,8 +54,7 @@
   ],
   "title": "Hacienda Villejé | historia de la hacienda villejé.",
   "description": "Cuatro siglos de historia de la Hacienda Villejé desde la época de la colonia de Hernán Cortés hasta los tiempos actuales.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/la-casita-de-munecas/",
@@ -68,8 +66,7 @@
   ],
   "title": "Hacienda Villejé | La casita de muñecas",
   "description": "La Hacienda Villejé es un excelente lugar para venir con niños donde grandes entretenimientos les aguardan. La “casita de muñecas” es la delicia de los pequeños.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/lugares_con_encanto/",
@@ -81,8 +78,7 @@
   ],
   "title": "Hacienda Villejé | Lugares con encanto",
   "description": "Bajo un aura colonial, los hermosos arcos y jardines de la Hacienda Villeje transportan al visitante a un Mexico lleno de encanto y leyenda.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/musica_maestro/",
@@ -94,8 +90,7 @@
   ],
   "title": "Hacienda Villejé | música para tu evento.",
   "description": "La música es una de las claves para el éxito de tu fiesta. En Hacienda Villejé, te ofrecemos una amplia gama de opciones musicales.\n\n\n\n",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/portfolio_page/boda_civil/",
@@ -150,8 +145,7 @@
   ],
   "title": "Hacienda Villejé | Sugerencias",
   "description": "La hacienda Villejé es el escenario ideal para cualquier tipo de eventos familiares o profesionales: bodas, bautizos, XV años, conferencias, etc.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/category/sugerencias/",
@@ -162,8 +156,7 @@
   ],
   "title": "Hacienda Villejé | sugerencias",
   "description": "La hacienda Villejé es el escenario ideal para cualquier tipo de eventos familiares o profesionales: bodas, bautizos, XV años, conferencias, etc.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/category/la-hacienda/",
@@ -174,8 +167,7 @@
   ],
   "title": "Hacienda Villejé | la hacienda",
   "description": "La hacienda Villejé es el escenario ideal para cualquier tipo de eventos familiares o profesionales: bodas, bautizos, XV años, conferencias, etc.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/category/celebraciones_familiares/",
@@ -186,8 +178,7 @@
   ],
   "title": "Hacienda Villejé | celebraciones familiares",
   "description": "La hacienda Villejé es el escenario ideal para cualquier tipo de eventos familiares o profesionales: bodas, bautizos, XV años, conferencias, etc.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/category/bodas_aniversarios/",
@@ -198,8 +189,7 @@
   ],
   "title": "Hacienda Villejé | bodas y aniversarios",
   "description": "La hacienda Villejé es el escenario ideal para cualquier tipo de eventos familiares o profesionales: bodas, bautizos, XV años, conferencias, etc.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/page/2/",
@@ -210,7 +200,6 @@
   ],
   "title": "Hacienda Villejé | El evento de tu vida",
   "description": "Bajo un aura colonial, los hermosos arcos y jardines de la hacienda Villejé transportan al visitante a un Mexico lleno de encanto y leyenda.",
-  "header": "t20",
-  "placeholder": true
+  "header": "t20"
  }
 ]

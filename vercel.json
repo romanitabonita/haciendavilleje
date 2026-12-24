@@ -3,5 +3,22 @@
   "cleanUrls": false,
   "trailingSlash": true,
   "buildCommand": null,
-  "framework": null
+  "framework": null,
+  "redirects": [
+    {
+      "source": "/en/",
+      "destination": "/entretenimiento/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/historia/",
+      "destination": "/category/sugerencias/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/ninos/",
+      "destination": "/category/sugerencias/",
+      "permanent": true
+    }
+  ]
 }

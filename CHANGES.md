@@ -52,7 +52,15 @@ Main content rebuilt: title band, the three contact columns (address with VER MA
 
 ## /entretenimiento/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the single blog post with the large photo, category line, title, text, thumbnail gallery with captions, and the sidebar (Recién publicado, Categories, Tags). Styles in `/assets/css/blog.css`.
+
+- Comment form dropped (NL.7): the "Publicar un comentario" form posted to wp-comments-post.php, which a static site cannot answer, so the form, its two e-mail subscription check boxes and the Akismet notice are gone. The old live page had no visible comments.
+- drop: "Publicar un comentario Recibir un email con los siguientes comentarios a esta entrada. Recibir un email con cada nueva entrada. Este sitio usa Akismet para reducir el spam. Aprende cómo se procesan los datos de tus comentarios."
+- Gallery thumbnails linked to WordPress attachment pages (`?attachment_id=`), which do not exist in the rebuild. Each 150x150 thumbnail now links to the full-size photo file instead; captions and order are unchanged. There is no lightbox.
+- Links inside the text pointing to old WordPress addresses (`?p=`, `?page_id=`, `?portfolio_page=`) now point to the matching rebuilt pages (/musica_maestro/, /la-casita-de-munecas/, /contacto/, /portfolio_page/boda_civil/).
+- Sidebar: "Recién publicado" and "Categories" keep their text and links. The tag cloud shows the two tags as plain labels (the /tag/ archive pages are not part of the rebuild), and the tag "nińos" (live typo, n with a tilde accent) is spelled "niños".
+- drop: "historia nińos"
+- add: "historia niños"
 
 ## /galeria-lugares-con-encanto/
 
@@ -64,19 +72,53 @@ Main content rebuilt: the full-screen slider with the four photos (Fuente de la 
 
 ## /historia_de_la_hacienda/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the single blog post with the large photo, category line, title, text, thumbnail gallery with captions, and the sidebar (Recién publicado, Categories, Tags). Styles in `/assets/css/blog.css`.
+
+- Comment form dropped (NL.7): the "Publicar un comentario" form posted to wp-comments-post.php, which a static site cannot answer, so the form, its two e-mail subscription check boxes and the Akismet notice are gone. The old live page had no visible comments.
+- drop: "Publicar un comentario Recibir un email con los siguientes comentarios a esta entrada. Recibir un email con cada nueva entrada. Este sitio usa Akismet para reducir el spam. Aprende cómo se procesan los datos de tus comentarios."
+- Gallery thumbnails linked to WordPress attachment pages (`?attachment_id=`), which do not exist in the rebuild. Each 150x150 thumbnail now links to the full-size photo file instead; captions and order are unchanged. There is no lightbox.
+- Links inside the text pointing to old WordPress addresses (`?p=`, `?page_id=`, `?portfolio_page=`) now point to the matching rebuilt pages (/musica_maestro/, /la-casita-de-munecas/, /contacto/, /portfolio_page/boda_civil/).
+- Sidebar: "Recién publicado" and "Categories" keep their text and links. The tag cloud shows the two tags as plain labels (the /tag/ archive pages are not part of the rebuild), and the tag "nińos" (live typo, n with a tilde accent) is spelled "niños".
+- drop: "historia nińos"
+- add: "historia niños"
+- Gallery caption junk dropped: the live caption of the second photo ended with seven stray "<" characters.
+- drop: "<<<<<<<"
 
 ## /la-casita-de-munecas/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the single blog post with the large photo, category line, title, text, thumbnail gallery with captions, and the sidebar (Recién publicado, Categories, Tags). Styles in `/assets/css/blog.css`.
+
+- Comment form dropped (NL.7): the "Publicar un comentario" form posted to wp-comments-post.php, which a static site cannot answer, so the form, its two e-mail subscription check boxes and the Akismet notice are gone. The old live page had no visible comments.
+- drop: "Publicar un comentario Recibir un email con los siguientes comentarios a esta entrada. Recibir un email con cada nueva entrada. Este sitio usa Akismet para reducir el spam. Aprende cómo se procesan los datos de tus comentarios."
+- Gallery thumbnails linked to WordPress attachment pages (`?attachment_id=`), which do not exist in the rebuild. Each 150x150 thumbnail now links to the full-size photo file instead; captions and order are unchanged. There is no lightbox.
+- Links inside the text pointing to old WordPress addresses (`?p=`, `?page_id=`, `?portfolio_page=`) now point to the matching rebuilt pages (/musica_maestro/, /la-casita-de-munecas/, /contacto/, /portfolio_page/boda_civil/).
+- Sidebar: "Recién publicado" and "Categories" keep their text and links. The tag cloud shows the two tags as plain labels (the /tag/ archive pages are not part of the rebuild), and the tag "nińos" (live typo, n with a tilde accent) is spelled "niños".
+- drop: "historia nińos"
+- add: "historia niños"
 
 ## /lugares_con_encanto/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the single blog post with the large photo, category line, title, text, thumbnail gallery with captions, and the sidebar (Recién publicado, Categories, Tags). Styles in `/assets/css/blog.css`.
+
+- Comment form dropped (NL.7): the "Publicar un comentario" form posted to wp-comments-post.php, which a static site cannot answer, so the form, its two e-mail subscription check boxes and the Akismet notice are gone. The old live page had no visible comments.
+- drop: "Publicar un comentario Recibir un email con los siguientes comentarios a esta entrada. Recibir un email con cada nueva entrada. Este sitio usa Akismet para reducir el spam. Aprende cómo se procesan los datos de tus comentarios."
+- Gallery thumbnails linked to WordPress attachment pages (`?attachment_id=`), which do not exist in the rebuild. Each 150x150 thumbnail now links to the full-size photo file instead; captions and order are unchanged. There is no lightbox.
+- Links inside the text pointing to old WordPress addresses (`?p=`, `?page_id=`, `?portfolio_page=`) now point to the matching rebuilt pages (/musica_maestro/, /la-casita-de-munecas/, /contacto/, /portfolio_page/boda_civil/).
+- Sidebar: "Recién publicado" and "Categories" keep their text and links. The tag cloud shows the two tags as plain labels (the /tag/ archive pages are not part of the rebuild), and the tag "nińos" (live typo, n with a tilde accent) is spelled "niños".
+- drop: "historia nińos"
+- add: "historia niños"
 
 ## /musica_maestro/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the single blog post with the large photo, category line, title, text, thumbnail gallery with captions, and the sidebar (Recién publicado, Categories, Tags). Styles in `/assets/css/blog.css`.
+
+- Comment form dropped (NL.7): the "Publicar un comentario" form posted to wp-comments-post.php, which a static site cannot answer, so the form, its two e-mail subscription check boxes and the Akismet notice are gone. The old live page had no visible comments.
+- drop: "Publicar un comentario Recibir un email con los siguientes comentarios a esta entrada. Recibir un email con cada nueva entrada. Este sitio usa Akismet para reducir el spam. Aprende cómo se procesan los datos de tus comentarios."
+- Gallery thumbnails linked to WordPress attachment pages (`?attachment_id=`), which do not exist in the rebuild. Each 150x150 thumbnail now links to the full-size photo file instead; captions and order are unchanged. There is no lightbox.
+- Links inside the text pointing to old WordPress addresses (`?p=`, `?page_id=`, `?portfolio_page=`) now point to the matching rebuilt pages (/musica_maestro/, /la-casita-de-munecas/, /contacto/, /portfolio_page/boda_civil/).
+- Sidebar: "Recién publicado" and "Categories" keep their text and links. The tag cloud shows the two tags as plain labels (the /tag/ archive pages are not part of the rebuild), and the tag "nińos" (live typo, n with a tilde accent) is spelled "niños".
+- drop: "historia nińos"
+- add: "historia niños"
 
 ## /portfolio_page/boda_civil/
 
@@ -116,24 +158,93 @@ Main content rebuilt (NL.6): Seven photos, text (page title "XV Años" as on the
 
 ## /sugerencias/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the "Sugerencias" title band (blurred hacienda photo, as on /contacto/) and the card grid with the five posts (photo, date, title, excerpt). Cards use the original 550x498 crops. Styles in `/assets/css/blog.css`, layout script `/assets/js/masonry.js`.
+
+- Masonry: the live grid was positioned by a theme script. The rebuild uses a 20-line script that puts each card in the shortest column (four columns on wide screens, three, two and one on smaller ones); without JavaScript the cards sit in a plain grid.
+- The "Cargar más" infinite scroll button (empty and invisible on the live page, there is only one page of posts) is not included.
+- Card links are root-relative.
 
 ## /category/sugerencias/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the "sugerencias" category listing with the title band, the large post cards (photo, date, "en Uncategorized", title, full text and gallery) and the sidebar (Recién publicado, Categories with the current category highlighted, Tags). Styles in `/assets/css/blog.css`.
+
+- Like and comment counters dropped: each post ended with a comment count (always 0, linking to a comment form) and a "like" heart button whose counter was saved by a WordPress plugin script. Neither works on a static site.
+- drop: "0 5 September 16, 2014"
+- add: "September 16, 2014"
+- drop: "0 1 September 2, 2014"
+- add: "September 2, 2014"
+- drop: "0 3 August 26, 2014"
+- add: "August 26, 2014"
+- drop: "0 0 August 8, 2014"
+- add: "August 8, 2014"
+- drop: "0 1 Recién publicado"
+- add: "Recién publicado"
+- Search widget ("Buscar") dropped, as the header search (see Site-wide), together with its hidden "Search for:" label.
+- drop: "historia nińos Buscar Search for:"
+- add: "historia niños"
+- Gallery thumbnails, in-text links and the tag cloud follow the same rules as the single posts (thumbnails link to the full photo; old `?p=` links point to the rebuilt pages; tags are plain labels, "nińos" spelled "niños").
+- Gallery caption junk dropped: seven stray "<" characters at the end of one caption of the history post.
+- drop: "<<<<<<<"
+- The first thumbnail of the history post was a broken image on the live listing (its alt text showed instead); the rebuild shows the photo.
 
 ## /category/la-hacienda/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the "la hacienda" category listing with the title band, the large post cards (photo, date, "en Uncategorized", title, full text and gallery) and the sidebar (Recién publicado, Categories with the current category highlighted, Tags). Styles in `/assets/css/blog.css`.
+
+- Like and comment counters dropped: each post ended with a comment count (always 0, linking to a comment form) and a "like" heart button whose counter was saved by a WordPress plugin script. Neither works on a static site.
+- drop: "0 5 September 16, 2014"
+- add: "September 16, 2014"
+- drop: "0 1 August 8, 2014"
+- add: "August 8, 2014"
+- drop: "0 1 Recién publicado"
+- add: "Recién publicado"
+- Search widget ("Buscar") dropped, as the header search (see Site-wide), together with its hidden "Search for:" label.
+- drop: "historia nińos Buscar Search for:"
+- add: "historia niños"
+- Gallery thumbnails, in-text links and the tag cloud follow the same rules as the single posts (thumbnails link to the full photo; old `?p=` links point to the rebuilt pages; tags are plain labels, "nińos" spelled "niños").
+- Gallery caption junk dropped: seven stray "<" characters at the end of one caption of the history post.
+- drop: "<<<<<<<"
+- The first thumbnail of the history post was a broken image on the live listing (its alt text showed instead); the rebuild shows the photo.
 
 ## /category/celebraciones_familiares/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the "celebraciones familiares" category listing with the title band, the large post cards (photo, date, "en Uncategorized", title, full text and gallery) and the sidebar (Recién publicado, Categories with the current category highlighted, Tags). Styles in `/assets/css/blog.css`.
+
+- Like and comment counters dropped: each post ended with a comment count (always 0, linking to a comment form) and a "like" heart button whose counter was saved by a WordPress plugin script. Neither works on a static site.
+- drop: "0 3 August 26, 2014"
+- add: "August 26, 2014"
+- drop: "0 0 Recién publicado"
+- add: "Recién publicado"
+- Search widget ("Buscar") dropped, as the header search (see Site-wide), together with its hidden "Search for:" label.
+- drop: "historia nińos Buscar Search for:"
+- add: "historia niños"
+- Gallery thumbnails, in-text links and the tag cloud follow the same rules as the single posts (thumbnails link to the full photo; old `?p=` links point to the rebuilt pages; tags are plain labels, "nińos" spelled "niños").
+- The first thumbnail of the history post was a broken image on the live listing (its alt text showed instead); the rebuild shows the photo.
 
 ## /category/bodas_aniversarios/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): the "bodas y aniversarios" category listing with the title band, the large post cards (photo, date, "en Uncategorized", title, full text and gallery) and the sidebar (Recién publicado, Categories with the current category highlighted, Tags). Styles in `/assets/css/blog.css`.
+
+- Like and comment counters dropped: each post ended with a comment count (always 0, linking to a comment form) and a "like" heart button whose counter was saved by a WordPress plugin script. Neither works on a static site.
+- drop: "0 3 August 26, 2014"
+- add: "August 26, 2014"
+- drop: "0 0 Recién publicado"
+- add: "Recién publicado"
+- Search widget ("Buscar") dropped, as the header search (see Site-wide), together with its hidden "Search for:" label.
+- drop: "historia nińos Buscar Search for:"
+- add: "historia niños"
+- Gallery thumbnails, in-text links and the tag cloud follow the same rules as the single posts (thumbnails link to the full photo; old `?p=` links point to the rebuilt pages; tags are plain labels, "nińos" spelled "niños").
+- The first thumbnail of the history post was a broken image on the live listing (its alt text showed instead); the rebuild shows the photo.
 
 ## /page/2/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.7): page 2 of the home blog listing. It is the home page (slider, three intro columns, filter, four feature cards) with the one portfolio card that did not fit on page 1, Noche de Gala (eventos profesionales). Same styles and scripts as `/`.
+
+- The "ver más opciones" button is not shown (there is no page 3), as on the live page.
+- Slider buttons, filter and the other deliberate home differences listed under `/` apply here too.
+
+## Redirects (vercel.json, NL.7)
+
+- /en/ redirects (permanent) to /entretenimiento/, as the live site does today.
+- /tag/historia/ and /tag/ninos/ (the two tag archives the live sidebar linked to) redirect to /category/sugerencias/, which lists every post, instead of returning 404.
+- Not redirected on purpose: /feed/ and `?p=` style links (out of scope).
