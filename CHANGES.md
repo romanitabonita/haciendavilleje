@@ -80,19 +80,39 @@ Main content not built yet (placeholder page with the shared header, side menu a
 
 ## /portfolio_page/boda_civil/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.6): Eight photos in the original order, text, "Categoría" line and the previous arrow (to Boda Religiosa). Two columns (photos left, text right) as on the live page, one column under 600 px. Styles in `/assets/css/portfolio-page.css`, shared by the four event pages.
+
+- The live page has no lightbox or slider (photos are plain stacked images), so none was added; the photos load lazily.
+- Links in the text: "música de tu elección" now points to /musica_maestro/ (the live `?p=21786`) and "Ven a visitarnos" / "Solicita información" to /contacto/ (the live `?page_id=21738`), since the old query URLs no longer exist.
+- Photos come from the upload archive at the same size the live page uses (800x800 or 800x600, one 1920x845); the live Jetpack photon copies are not used.
+- The header search icon is dropped site-wide; the current menu item is highlighted, which the live page did not do on this page.
 
 ## /portfolio_page/boda_religiosa/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.6): Nine photos in the original order, text, "Categoría" line and the next arrow (to Boda Civil). Two columns (photos left, text right) as on the live page, one column under 600 px. Styles in `/assets/css/portfolio-page.css`, shared by the four event pages.
+
+- The live page has no lightbox or slider (photos are plain stacked images), so none was added; the photos load lazily.
+- Links in the text: "música de tu elección" now points to /musica_maestro/ (the live `?p=21786`) and "Ven a visitarnos" / "Solicita información" to /contacto/ (the live `?page_id=21738`), since the old query URLs no longer exist.
+- Photos come from the upload archive at the same size the live page uses (800x800 or 800x600, one 1920x845); the live Jetpack photon copies are not used.
+- The header search icon is dropped site-wide; the current menu item is highlighted, which the live page did not do on this page.
 
 ## /portfolio_page/noche_de_gala/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.6): Four photos, text, "Categoría" line. Two columns (photos left, text right) as on the live page, one column under 600 px. Styles in `/assets/css/portfolio-page.css`, shared by the four event pages.
+
+- The live page has no lightbox or slider (photos are plain stacked images), so none was added; the photos load lazily.
+- Links in the text: "música de tu elección" now points to /musica_maestro/ (the live `?p=21786`) and "Ven a visitarnos" / "Solicita información" to /contacto/ (the live `?page_id=21738`), since the old query URLs no longer exist.
+- Photos come from the upload archive at the same size the live page uses (800x800 or 800x600, one 1920x845); the live Jetpack photon copies are not used.
+- The header search icon is dropped site-wide; the current menu item is highlighted, which the live page did not do on this page.
 
 ## /portfolio_page/quinceanera/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt (NL.6): Seven photos, text (page title "XV Años" as on the live page), "Categoría" line. Two columns (photos left, text right) as on the live page, one column under 600 px. Styles in `/assets/css/portfolio-page.css`, shared by the four event pages.
+
+- The live page has no lightbox or slider (photos are plain stacked images), so none was added; the photos load lazily.
+- Links in the text: "música de tu elección" now points to /musica_maestro/ (the live `?p=21786`) and "Ven a visitarnos" / "Solicita información" to /contacto/ (the live `?page_id=21738`), since the old query URLs no longer exist.
+- Photos come from the upload archive at the same size the live page uses (800x800 or 800x600, one 1920x845); the live Jetpack photon copies are not used.
+- The header search icon is dropped site-wide; the current menu item is highlighted, which the live page did not do on this page.
 
 ## /sugerencias/
 

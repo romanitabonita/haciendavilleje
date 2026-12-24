@@ -1,0 +1,17 @@
+/* Hacienda Villejé - single portfolio pages (boda civil, boda religiosa, XV años, noche de gala). */
+.hv-pf{padding-top:120px;padding-bottom:60px}
+.hv-pf__cols{display:grid;grid-template-columns:713px minmax(0,1fr);column-gap:40px;align-items:start}
+.hv-pf__images img{display:block;width:100%;height:auto;margin:0 0 18px}
+.hv-pf__title{margin:0;font-family:'Crete Round',serif;font-size:30px;line-height:36px;font-style:italic;font-weight:400;color:var(--text)}
+.hv-pf__text{padding-top:20px;font-family:'Open Sans',sans-serif;font-size:16px;line-height:23px;color:var(--text);text-align:justify}
+.hv-pf__text p{margin:0}
+.hv-pf__cat{margin-top:19px}
+.hv-pf__cat h6{margin:0;font-family:'Crete Round',serif;font-size:15px;line-height:23px;font-style:italic;font-weight:400;color:var(--accent)}
+.hv-pf__cat p{margin:0;font-family:'Open Sans',sans-serif;font-size:16px;line-height:23px;margin-top:4px;color:var(--text)}
+.hv-pf__nav{display:flex;justify-content:space-between;min-height:32px;padding:10px 0 0}
+.hv-pf__nav a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;color:var(--grey)}
+.hv-pf__nav a:hover,.hv-pf__nav a:focus-visible{color:var(--accent)}
+.hv-pf__nav .hv-pf-next{margin-left:auto}
+@media (max-width:1200px){.hv-pf__cols{grid-template-columns:63.5% minmax(0,1fr)}}
+@media (max-width:600px){.hv-pf__cols{display:block}.hv-pf__detail{margin-top:2px}}
+@media (max-width:600px){.hv-pf__text,.hv-pf__cat p{font-size:15px}.hv-pf__title{font-size:30px}}
