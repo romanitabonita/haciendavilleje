@@ -8,3 +8,5 @@ _reference/compare/
 _reference/mirror/
 _reference/compare/*.png
 __pycache__/
+.vercel
+.env*
