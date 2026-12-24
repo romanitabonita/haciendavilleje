@@ -66,13 +66,15 @@ button:focus:not(:focus-visible){outline:none}
 .footer_top{padding:82px 0 76px}
 .footer_cols{display:flex;width:1100px;margin:0 auto}
 .footer_col{width:275px;min-height:453px;font-size:15px;color:#a2a2a2}
-.footer_col+.footer_col{border-left:1px solid #484848;padding-left:30px}
-.footer_col.column4{padding-left:35px}
+.footer_col.column1{padding-right:30px}
+.footer_col+.footer_col{border-left:1px solid #484848;padding:0 30px}
+.footer_col.column4{padding:0 0 0 35px}
 .footer_col a{color:#a2a2a2}
+.footer_col img{height:auto}
 .footer_col a:hover{color:#fff}
 .footer_col h4{margin:0 0 15px;color:#fff;font-size:13px;line-height:20px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
-.footer_logo{display:block;margin:0;width:245px;height:180px}
-.footer_separator{height:2px;margin:27px 0 10px}
+.footer_logo{display:block;margin:0;width:100%;max-width:none;height:auto}
+.footer_separator{height:2px;margin:25px 0 10px}
 .social{display:inline-block;margin:0 14px 14px 0}
 .social a svg{width:17px;height:17px}
 .social:first-of-type a svg{width:22px;height:22px}
@@ -110,12 +112,24 @@ button:focus:not(:focus-visible){outline:none}
   .mobile_menu li.active>a,.mobile_menu a:hover{color:var(--accent)}
   .content_top_margin{margin-top:0}
   .container_inner{width:auto;margin:0 25px}
-  .footer_cols{display:block;width:auto}
-  .footer_col,.footer_col+.footer_col,.footer_col.column4{width:auto;min-height:0;border:0;padding:0 15px;margin:0 0 25px}
-  .footer_top{padding:82px 0 76px}
+  .footer_cols{width:768px}
+  .footer_col{width:25%}
   .js-uncover .site_footer{position:relative}
 }
 @media (min-width:481px) and (max-width:1000px){
   .header_bottom{padding:0 45px}
   .side_menu_button_link{padding-right:12px}
 }
+
+/* footer: four columns down to 601px (container 768/600 as Stockholm), stacked below */
+@media (max-width:768px){
+  .footer_cols{width:600px}
+  .social a{margin:2.25px}
+}
+@media (max-width:600px){
+  .footer_cols{display:block;width:420px}
+  .footer_col,.footer_col+.footer_col,.footer_col.column1,.footer_col.column4{width:auto;min-height:0;border:0;padding:0 0 25px;margin:0 0 25px}
+  .footer_col.column4{margin:0}
+}
+@media (max-width:480px){.footer_cols{width:auto;padding:0 25px}}
+@media (max-width:420px){.footer_cols{padding:0 15px}}
