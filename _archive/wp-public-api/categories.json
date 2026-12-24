@@ -1,0 +1,202 @@
+[
+ {
+  "id": 90,
+  "count": 2,
+  "description": "",
+  "link": "http://haciendavilleje.com/category/bodas_aniversarios/",
+  "name": "bodas y aniversarios",
+  "slug": "bodas_aniversarios",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories/90"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/posts?categories=90"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "count": 2,
+  "description": "",
+  "link": "http://haciendavilleje.com/category/celebraciones_familiares/",
+  "name": "celebraciones familiares",
+  "slug": "celebraciones_familiares",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories/89"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/posts?categories=89"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "count": 0,
+  "description": "",
+  "link": "http://haciendavilleje.com/category/eventosprofesionales/",
+  "name": "eventos profesionales",
+  "slug": "eventosprofesionales",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories/91"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/posts?categories=91"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "count": 3,
+  "description": "",
+  "link": "http://haciendavilleje.com/category/la-hacienda/",
+  "name": "la hacienda",
+  "slug": "la-hacienda",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories/88"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/posts?categories=88"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "count": 5,
+  "description": "",
+  "link": "http://haciendavilleje.com/category/sugerencias/",
+  "name": "sugerencias",
+  "slug": "sugerencias",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories/74"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/posts?categories=74"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

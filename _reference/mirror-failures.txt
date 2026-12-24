@@ -1,0 +1,10 @@
+http://fonts.googleapis.com	HTTP Error 404: Not Found
+http://haciendavilleje.com/wp-content/themes/stockholm/images/prettyPhoto/facebook/default_thumbnail.gif	HTTP Error 404: Not Found
+http://haciendavilleje.com/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.css	HTTP Error 404: Not Found
+http://www.haciendavilleje.com/wp-content/uploads/2014/12/0068-homepage.jpg	HTTP Error 404: Not Found
+http://www.haciendavilleje.com/wp-content/uploads/2014/12/0120-16014-Nuestra-boda-portfolio.jpg	HTTP Error 404: Not Found
+http://www.haciendavilleje.com/wp-content/uploads/2014/12/0130-16078-Nuestra-boda-portfolio.jpg	HTTP Error 404: Not Found
+http://www.haciendavilleje.com/wp-content/uploads/2014/12/0109%E2%80%93-blog.jpg	HTTP Error 404: Not Found
+http://www.haciendavilleje.com/wp-content/uploads/2014/12/0157-blog.jpg	HTTP Error 404: Not Found
+https://fonts.googleapis.com/css?family=Google%2BSans%2BText:400&amp%3Btext=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&amp%3Blang=en	HTTP Error 400: Bad Request
+http://www.haciendavilleje.com/wp-content/uploads/2014/12/0215-14038-Rancho-de-los-Monter-portfolio.jpg	HTTP Error 404: Not Found

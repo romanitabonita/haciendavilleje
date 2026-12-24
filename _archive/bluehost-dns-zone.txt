@@ -1,0 +1,25 @@
+# haciendavilleje.com DNS zone as shown in Bluehost Domains > DNS on 2026-12-23 (TTL 4 hours on every record)
+# Registrar: Bluehost; registration expires 2027-11-22, autorenew on, domain lock on.
+# Nameservers at capture: ns1.bluehost.com, ns2.bluehost.com
+A      autoconfig    198.57.190.248
+A      autodiscover  198.57.190.248
+A      cpanel        198.57.190.248
+A      @             198.57.190.248
+A      localhost     127.0.0.1
+A      mail          198.57.190.248
+A      ns1           198.57.190.248
+A      ns2           198.57.190.248
+A      webdisk       198.57.190.248
+A      webmail       198.57.190.248
+A      whm           198.57.190.248
+CNAME  ftp           haciendavilleje.com
+CNAME  imap          mail.haciendavilleje.com
+CNAME  pop           mail.haciendavilleje.com
+CNAME  smtp          mail.haciendavilleje.com
+CNAME  www           haciendavilleje.com
+MX     @             mail.haciendavilleje.com   (priority 0 per public DNS)
+TXT    @             google-site-verification=1MC4nAuaqQF2J7zutuuOigldtg5DBsb1VEnNTQToAcg
+TXT    @             google-site-verification=_f-6tFcM3Ph9Fc2PPIMSDGHF67kcbYF-ekmgACr4vWU
+TXT    @             v=spf1 a mx ptr include:bluehost.com ip4:198.57.190.248 ?all
+SRV    _autodiscover._tcp  cpanelemaildiscovery.cpanel.net
+# Not seen: DKIM or DMARC records.

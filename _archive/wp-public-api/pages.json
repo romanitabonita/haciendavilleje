@@ -1,0 +1,346 @@
+[
+ {
+  "id": 22086,
+  "date": "2015-01-10T19:56:48",
+  "date_gmt": "2015-01-11T03:56:48",
+  "guid": {
+   "rendered": "http://www.haciendavilleje.com/?page_id=22086"
+  },
+  "modified": "2015-01-13T12:28:21",
+  "modified_gmt": "2015-01-13T20:28:21",
+  "slug": "galeria-lugares-con-encanto",
+  "status": "publish",
+  "type": "page",
+  "link": "http://haciendavilleje.com/galeria-lugares-con-encanto/",
+  "title": {
+   "rendered": "Galeria: Lugares con encanto"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "full_width.php",
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/22086"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/comments?post=22086"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 6,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/22086/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 22128,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/22086/revisions/22128"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/media?parent=22086"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 21749,
+  "date": "2014-12-30T09:33:47",
+  "date_gmt": "2014-12-30T17:33:47",
+  "guid": {
+   "rendered": "http://www.haciendavilleje.com/?page_id=21749"
+  },
+  "modified": "2014-12-30T18:59:16",
+  "modified_gmt": "2014-12-31T02:59:16",
+  "slug": "sugerencias",
+  "status": "publish",
+  "type": "page",
+  "link": "http://haciendavilleje.com/sugerencias/",
+  "title": {
+   "rendered": "Sugerencias"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 5,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "blog-masonry-full-width.php",
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21749"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/comments?post=21749"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 2,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21749/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 21809,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21749/revisions/21809"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/media?parent=21749"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 21746,
+  "date": "2014-12-30T09:30:09",
+  "date_gmt": "2014-12-30T17:30:09",
+  "guid": {
+   "rendered": "http://www.haciendavilleje.com/?page_id=21746"
+  },
+  "modified": "2015-01-31T23:50:42",
+  "modified_gmt": "2015-02-01T07:50:42",
+  "slug": "pagina-de-inicio",
+  "status": "publish",
+  "type": "page",
+  "link": "http://haciendavilleje.com/",
+  "title": {
+   "rendered": "Inicio"
+  },
+  "content": {
+   "rendered": "<div    class=\"vc_row wpb_row section vc_row-fluid\" style='background-color:#f5f5f5; padding-top:75px; padding-bottom:35px; text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\"><div class=\"vc_row wpb_row vc_inner vc_row-fluid\"><div class=\"wpb_column vc_column_container vc_col-sm-4\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<h6>Organizamos</h6>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:5px;margin-bottom:0px\"></div>\n\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<h5>El EVENTO DE TU VIDA</h5>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:20px;margin-bottom:0px\"></div>\n\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>Disfrutamos con cada detalle de tu boda. Somos expertos en hacerte la vida fácil y preparar con esmero tu ceremonia, el banquete y todas las atracciones con las que deleitar a tus invitados. Deja a nuestro cargo los arreglos florales y musicales de la velada. El placer es nuestro.</p>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:40px;margin-bottom:0px\"></div>\n</div></div><div class=\"wpb_column vc_column_container vc_col-sm-4\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<h6>Somos expertos en</h6>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:5px;margin-bottom:0px\"></div>\n\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<h5>ACONTECIMIENTOS FAMILIARES</h5>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:20px;margin-bottom:0px\"></div>\n\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>Celebrar la familia es nuestra manera de entender la vida. No hay mejor sitio que Villejé para disfrutar de unos XV años o de un bautizo. Déjate guiar con nuestras sugerencias en el menú y en la distribución del espacio. Tan solo disfruta de tu familia. El resto es nuestro trabajo.</p>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:40px;margin-bottom:0px\"></div>\n</div></div><div class=\"wpb_column vc_column_container vc_col-sm-4\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<h6>Abrimos nuestras puertas a</h6>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:5px;margin-bottom:0px\"></div>\n\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<h5>EVENTOS PROFESIONALES</h5>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:20px;margin-bottom:0px\"></div>\n\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>Una noche de gala, una conferencia profesional o una reunión de empresa siempre nos brinda la oportunidad de poner nuestra capacidad de organización a su disposición. Todo los detalles en nuestro empeño por servirle serán el reflejo de la imagen de su marca.</p>\n\n\t\t</div>\n\t</div>\n<div class=\"separator  transparent center  \" style=\"margin-top:40px;margin-bottom:0px\"></div>\n</div></div></div></div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>&nbsp;</p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>&nbsp;</p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>   </p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>&nbsp;</p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12 vc_custom_1420018407830\"><div class=\"wpb_wrapper\"><div class='projects_holder_outer v3 portfolio_no_space portfolio_with_hover_text '><div class='filter_outer left_align'><div class='filter_holder '><ul><li class='filter' data-filter='all'><span>   Filtrar por:</span></li><li class='filter' data-filter='portfolio_category_78'><span>acontecimientos familiares</span></li><li class='filter' data-filter='portfolio_category_79'><span>bodas y aniversarios</span></li><li class='filter' data-filter='portfolio_category_80'><span>eventos profesionales</span></li></ul></div></div><div class='projects_holder clearfix v3 hover_text no_space portfolio_square_image'>\n<article class='mix portfolio_category_79 '><div class='image_holder elegant_hover'><span class='image'><img width=\"550\" height=\"550\" src=\"https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=550%2C550\" class=\"attachment-portfolio-square size-portfolio-square wp-post-image\" alt=\"\" srcset=\"https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?w=800 800w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=150%2C150 150w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=300%2C300 300w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=768%2C768 768w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=550%2C550 550w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=500%2C500 500w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/civ-00-1.jpg?resize=700%2C700 700w\" sizes=\"(max-width: 550px) 100vw, 550px\" /></span><a class='portfolio_link_class' href='http://haciendavilleje.com/portfolio_page/boda_civil/' target='_self'></a><div class=\"portfolio_shader\"></div><div class=\"text_holder\"><div class=\"text_holder_inner\"><div class=\"text_holder_inner2\"><h4 class=\"portfolio_title\" style=\"font-size: 30px;\">Boda Civil</h4><span class=\"project_category\"><span> </span>bodas y aniversarios</span></div></div></div></div></article>\n<article class='mix portfolio_category_79 '><div class='image_holder elegant_hover'><span class='image'><img width=\"550\" height=\"550\" src=\"https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/0131-16097-Nuestra-boda–-blog-800x600.jpg?resize=550%2C550\" class=\"attachment-portfolio-square size-portfolio-square wp-post-image\" alt=\"Marichis homenajando a los novios en la Hacienda Villejé\" srcset=\"https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/0131-16097-Nuestra-boda–-blog-800x600.jpg?resize=150%2C150 150w, https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/0131-16097-Nuestra-boda–-blog-800x600.jpg?resize=550%2C550 550w, https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/0131-16097-Nuestra-boda–-blog-800x600.jpg?resize=600%2C600 600w, https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/0131-16097-Nuestra-boda–-blog-800x600.jpg?resize=500%2C500 500w\" sizes=\"(max-width: 550px) 100vw, 550px\" /></span><a class='portfolio_link_class' href='http://haciendavilleje.com/portfolio_page/boda_religiosa/' target='_self'></a><div class=\"portfolio_shader\"></div><div class=\"text_holder\"><div class=\"text_holder_inner\"><div class=\"text_holder_inner2\"><h4 class=\"portfolio_title\" style=\"font-size: 30px;\">Boda Religiosa</h4><span class=\"project_category\"><span> </span>bodas y aniversarios</span></div></div></div></div></article>\n<article class='mix portfolio_category_78 '><div class='image_holder elegant_hover'><span class='image'><img width=\"550\" height=\"550\" src=\"https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=550%2C550\" class=\"attachment-portfolio-square size-portfolio-square wp-post-image\" alt=\"\" srcset=\"https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?w=800 800w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=150%2C150 150w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=300%2C300 300w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=768%2C768 768w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=550%2C550 550w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=500%2C500 500w, https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/quince-06-2.jpg?resize=700%2C700 700w\" sizes=\"(max-width: 550px) 100vw, 550px\" /></span><a class='portfolio_link_class' href='http://haciendavilleje.com/portfolio_page/quinceanera/' target='_self'></a><div class=\"portfolio_shader\"></div><div class=\"text_holder\"><div class=\"text_holder_inner\"><div class=\"text_holder_inner2\"><h4 class=\"portfolio_title\" style=\"font-size: 30px;\">XV Años</h4><span class=\"project_category\"><span> </span>acontecimientos familiares</span></div></div></div></div></article>\n<div class='filler'></div>\n<div class='filler'></div>\n<div class='filler'></div>\n</div><div class=\"portfolio_paging\"><span rel=\"2\" class=\"load_more\"><a href=\"http://haciendavilleje.com/wp-json/wp/v2/pages/page/2/?per_page=100&#038;page=1\" >ver más opciones</a></span></div><div class=\"portfolio_paging_loading\"><a href=\"javascript: void(0)\" class=\"qbutton\">Espere por favor...</a></div></div></div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p class=\"p1\"><span class=\"s1\"></p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' border-bottom: 1px solid #f5f5f5; padding-top:30px; text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12 vc_custom_1419579137876\"><div class=\"wpb_wrapper\"><div class='latest_post_holder boxes four_columns one_row'><ul><li class=\"clearfix\"><div class=\"boxes_image\"><a href=\"http://haciendavilleje.com/la-casita-de-munecas/\"><img width=\"550\" height=\"498\" src=\"https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-05B.jpg?resize=550%2C498\" class=\"attachment-portfolio-default size-portfolio-default wp-post-image\" alt=\"\" srcset=\"https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-05B.jpg?resize=550%2C498 550w, https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-05B.jpg?resize=480%2C434 480w, https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-05B.jpg?resize=125%2C112 125w\" sizes=\"(max-width: 550px) 100vw, 550px\" /><span class=\"latest_post_overlay\"><i class=\"icon_plus\" aria-hidden=\"true\"></i></span></a></div><div class=\"latest_post\" style='background-color: #ffffff;'><div class=\"latest_post_text\"><h4 class=\"latest_post_title \"><a href=\"http://haciendavilleje.com/la-casita-de-munecas/\">La casita de muñecas</a></h4><p class=\"excerpt\">La Hacienda Villejé es un excelente lugar&nbsp;para venir con niños donde&nbsp;grandes entretenimientos les aguardan. Esta acogedora&nbsp;&#8220;casita de muñecas&#8221;&nbsp;es la delicia de los pequeños&nbsp;(y no tan pequeños) que se ven totalmente inmersos&nbsp;en&nbsp;un pequeño universo a su medida.&nbsp;Todos los enseres de la casa:&nbsp;tacitas, sillas, mesas&nbsp;etc. han sido&nbsp;reducidos......</p></div></div></li><li class=\"clearfix\"><div class=\"boxes_image\"><a href=\"http://haciendavilleje.com/entretenimiento/\"><img width=\"550\" height=\"498\" src=\"https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-04B.jpg?resize=550%2C498\" class=\"attachment-portfolio-default size-portfolio-default wp-post-image\" alt=\"\" srcset=\"https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-04B.jpg?resize=550%2C498 550w, https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-04B.jpg?resize=480%2C434 480w, https://i2.wp.com/haciendavilleje.com/wp-content/uploads/2014/08/blog-04B.jpg?resize=125%2C112 125w\" sizes=\"(max-width: 550px) 100vw, 550px\" /><span class=\"latest_post_overlay\"><i class=\"icon_plus\" aria-hidden=\"true\"></i></span></a></div><div class=\"latest_post\" style='background-color: #ffffff;'><div class=\"latest_post_text\"><h4 class=\"latest_post_title \"><a href=\"http://haciendavilleje.com/entretenimiento/\">Entretenimiento para todos</a></h4><p class=\"excerpt\">En Villejé tienes la garantía de que&nbsp;todos tus invitados pasarán un día maravilloso. Disponemos de un área de recreo infantil ubicado justo en las inmediaciones del salón principal. Los niños podrán disfrutar de los clásicos columpios, trampolines, resbaladillas, inflables, además de la encantadora Casita del......</p></div></div></li><li class=\"clearfix\"><div class=\"boxes_image\"><a href=\"http://haciendavilleje.com/musica_maestro/\"><img width=\"550\" height=\"498\" src=\"https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-03B.jpg?resize=550%2C498\" class=\"attachment-portfolio-default size-portfolio-default wp-post-image\" alt=\"\" srcset=\"https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-03B.jpg?resize=550%2C498 550w, https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-03B.jpg?resize=480%2C434 480w, https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-03B.jpg?resize=125%2C112 125w\" sizes=\"(max-width: 550px) 100vw, 550px\" /><span class=\"latest_post_overlay\"><i class=\"icon_plus\" aria-hidden=\"true\"></i></span></a></div><div class=\"latest_post\" style='background-color: #ffffff;'><div class=\"latest_post_text\"><h4 class=\"latest_post_title \"><a href=\"http://haciendavilleje.com/musica_maestro/\">¡Música maestro!</a></h4><p class=\"excerpt\">La música es una de las&nbsp;claves&nbsp;para el éxito de tu fiesta. En Villejé,&nbsp;te ofrecemos&nbsp;una amplia gama de opciones. Si tu evento se inicia&nbsp;en la capilla, contamos con cuartetos de cuerdas de música clásica. Estos pueden ser acompañados de soprano o tenor, la opción de coro,......</p></div></div></li><li class=\"clearfix\"><div class=\"boxes_image\"><a href=\"http://haciendavilleje.com/historia_de_la_hacienda/\"><img width=\"550\" height=\"498\" src=\"https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-02B.jpg?resize=550%2C498\" class=\"attachment-portfolio-default size-portfolio-default wp-post-image\" alt=\"\" srcset=\"https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-02B.jpg?resize=550%2C498 550w, https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-02B.jpg?resize=480%2C434 480w, https://i1.wp.com/haciendavilleje.com/wp-content/uploads/2014/09/blog-02B.jpg?resize=125%2C112 125w\" sizes=\"(max-width: 550px) 100vw, 550px\" /><span class=\"latest_post_overlay\"><i class=\"icon_plus\" aria-hidden=\"true\"></i></span></a></div><div class=\"latest_post\" style='background-color: #ffffff;'><div class=\"latest_post_text\"><h4 class=\"latest_post_title \"><a href=\"http://haciendavilleje.com/historia_de_la_hacienda/\">La historia de la Hacienda Villejé</a></h4><p class=\"excerpt\">La Hacienda Villejé debe su nombre al conquistador Francisco de Villegas quien sirvió bajo el mando de Hernán Cortés durante la conquista de México en 1522. Como recompensa a su servicio le fue entregada la encomienda de Xocotitlán. La consolidación y primer apogeo de las......</p></div></div></li></ul></div></div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p></span></p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p>&nbsp;</p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>La Hacienda Villejé debe su nombre al conquistador Francisco de Villegas quien sirvió bajo el mando de Hernán Cortés durante la conquista de México en 1522. Como recompensa a su servicio le fue entregada la encomienda de Xocotitlán. La consolidación y primer apogeo de las&#8230;</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 1,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "full_width.php",
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21746"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/comments?post=21746"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 6,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21746/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 22202,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21746/revisions/22202"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/media?parent=21746"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 21738,
+  "date": "2014-12-26T23:40:18",
+  "date_gmt": "2014-12-27T07:40:18",
+  "guid": {
+   "rendered": "http://www.haciendavilleje.com/?page_id=21738"
+  },
+  "modified": "2022-03-18T19:59:07",
+  "modified_gmt": "2022-03-19T02:59:07",
+  "slug": "contacto",
+  "status": "publish",
+  "type": "page",
+  "link": "http://haciendavilleje.com/contacto/",
+  "title": {
+   "rendered": "Contacto"
+  },
+  "content": {
+   "rendered": "<div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p class=\"p1\"><span class=\"s1\"></p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid grid_section\" style='background-color:#ffffff; padding-top:100px; padding-bottom:90px; text-align:left;'><div class=\" section_inner clearfix\"><div class='section_inner_margin clearfix'><div class=\"wpb_column vc_column_container vc_col-sm-4\"><div class=\"wpb_wrapper\"><div class='q_icon_with_title  circle with_border_line'><div class=\"icon_holder q_icon_animation\" style=\" \"><div class=\"icon_holder_inner\"><span class=\"q_font_elegant_holder circle  custom-font\" style=\"font-size: 25px;\"><span class=\"icon_text_icon q_font_elegant_icon icon_pin_alt\" aria-hidden=\"true\" style=\"font-size: 25px;\"></span></span></div></div><div class=\"icon_text_holder\" style=\"padding-left: 100px\"><div class=\"icon_text_inner\" style=\"\"><h4 class=\"icon_title\" style=\"\">DIRECCIÓN</h4><p style=''>Hacienda Villejé s/n, Mavoro, Municipio de Jocotitlán,c.p. 50730. Estado de México.MÉXICO</p><a class='icon_with_title_link' href='https://www.google.com/maps/place/Ex+Hacienda+San+Jose+Villeje/@19.697264, 99.842334,10z/data=!4m2!3m1!1s0x85d25e396fa18347:0x6cecadf29b4c8fcc' target='_blank' style=''>VER MAPA</a></div></div></div></div></div><div class=\"wpb_column vc_column_container vc_col-sm-4\"><div class=\"wpb_wrapper\"><div class='q_icon_with_title  circle with_border_line'><div class=\"icon_holder q_icon_animation\" style=\" \"><div class=\"icon_holder_inner\"><span class=\"q_font_elegant_holder circle  custom-font\" style=\"font-size: 25px;\"><span class=\"icon_text_icon q_font_elegant_icon icon_phone\" aria-hidden=\"true\" style=\"font-size: 25px;\"></span></span></div></div><div class=\"icon_text_holder\" style=\"padding-left: 100px\"><div class=\"icon_text_inner\" style=\"\"><h4 class=\"icon_title\" style=\"\">TELÉFONO DE CONTACTO</h4><p style=''>CEL: (712) 130-7354, DIRECTO: (712) 122-0591</p></div></div></div></div></div><div class=\"wpb_column vc_column_container vc_col-sm-4\"><div class=\"wpb_wrapper\"><div class='q_icon_with_title  circle with_border_line'><div class=\"icon_holder q_icon_animation\" style=\" \"><div class=\"icon_holder_inner\"><span class=\"q_font_elegant_holder circle  custom-font\" style=\"font-size: 25px;\"><span class=\"icon_text_icon q_font_elegant_icon icon_mail_alt\" aria-hidden=\"true\" style=\"font-size: 25px;\"></span></span></div></div><div class=\"icon_text_holder\" style=\"padding-left: 100px\"><div class=\"icon_text_inner\" style=\"\"><h4 class=\"icon_title\" style=\"\">E-MAIL</h4><p style=''>informacion@haciendavilleje.com</p></div></div></div></div></div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_single_image wpb_content_element vc_custom_1421724142339 vc_align_center\">\n\t\t<div>\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t\n\t\t\t<img class=\" vc_box_border_grey \" src=\"https://i0.wp.com/haciendavilleje.com/wp-content/uploads/2014/12/solicita-una-cotizacion.png?fit=961%2C100\" width=\"961\" height=\"100\" alt=\"solicita-una-cotizacion\" title=\"solicita-una-cotizacion\" />\n\t\t</div> \n\t\t</div>\n\t</div> </div></div></div></div><div    class=\"vc_row wpb_row section vc_row-fluid\" style=' text-align:left;'><div class=\" full_section_inner clearfix\"><div class=\"wpb_column vc_column_container vc_col-sm-12\"><div class=\"wpb_wrapper\">\n\t<div class=\"wpb_text_column wpb_content_element \">\n\t\t<div class=\"wpb_wrapper\">\n\t\t\t<p></span></p>\n\n\t\t</div>\n\t</div>\n</div></div></div></div>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "DIRECCIÓNHacienda Villejé s/n, Mavoro, Municipio de Jocotitlán,c.p. 50730. Estado de México.MÉXICOVER MAPATELÉFONO DE CONTACTOCEL: (712) 130-7354, DIRECTO: (712) 122-0591E-MAILinformacion@haciendavilleje.com",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 9,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "contact-page.php",
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21738"
+    }
+   ],
+   "collection": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/comments?post=21738"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 6,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21738/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 22341,
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/pages/21738/revisions/22341"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "http://haciendavilleje.com/wp-json/wp/v2/media?parent=21738"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

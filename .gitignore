@@ -1,0 +1,8 @@
+.DS_Store
+
+# Full uploads archive (579 MB): kept locally, never committed
+_archive/uploads-mirror/
+# Working reference material: kept locally, never committed
+_reference/screenshots/
+_reference/compare/
+_reference/mirror/
