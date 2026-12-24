@@ -160,7 +160,7 @@ Main content rebuilt (NL.6): Seven photos, text (page title "XV Años" as on the
 
 Main content rebuilt (NL.7): the "Sugerencias" title band (blurred hacienda photo, as on /contacto/) and the card grid with the five posts (photo, date, title, excerpt). Cards use the original 550x498 crops. Styles in `/assets/css/blog.css`, layout script `/assets/js/masonry.js`.
 
-- Masonry: the live grid was positioned by a theme script. The rebuild uses a 20-line script that puts each card in the shortest column (four columns on wide screens, three, two and one on smaller ones); without JavaScript the cards sit in a plain grid.
+- Masonry: the live grid was positioned by a theme script. The rebuild uses a 20-line script that puts each card in the shortest column (five columns above 1400 px, four up to 1400 px and three up to 1000 px, as the theme's masonry widths; one column at 783 px and below, as the live page showed at 768 px, although the theme stylesheet would allow two); without JavaScript the cards sit in a plain grid.
 - The "Cargar más" infinite scroll button (empty and invisible on the live page, there is only one page of posts) is not included.
 - Card links are root-relative.
 

@@ -97,7 +97,7 @@ button:focus:not(:focus-visible){outline:none}
   .header_inner_left{position:static;height:100px}
   .logo_wrapper{height:100px;text-align:center}
   .q_logo{display:inline-block}
-  .mobile_menu_button{display:block;position:absolute;left:0;top:0;height:100px;width:19px;z-index:50}
+  .mobile_menu_button{display:block;position:absolute;left:0;top:0;height:100px;width:19px;z-index:50;text-align:left}
   .header_inner_right{position:absolute;right:0;top:0;height:100px;width:auto}
   .side_menu_button_link{padding:0 0 0 5px;line-height:100px;width:auto}
   .main_menu{display:none}
