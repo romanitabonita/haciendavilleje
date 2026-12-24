@@ -265,7 +265,8 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
 
 def serve(directory):
     handler = functools.partial(QuietHandler, directory=str(directory))
-    srv = socketserver.TCPServer(("127.0.0.1", 0), handler)
+    srv = socketserver.ThreadingTCPServer(("127.0.0.1", 0), handler)
+    srv.daemon_threads = True
     srv.allow_reuse_address = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv
@@ -293,6 +294,28 @@ def pixel_score(a_path, b_path, side_path):
     return pct, a.size, b.size
 
 
+LOAD_ALL_IMAGES = """async () => {
+  const wait = img => img.complete && img.naturalWidth ? null :
+    new Promise(r => { img.onload = img.onerror = r; setTimeout(r, 15000); });
+  document.querySelectorAll('img[loading=lazy]').forEach(img => { img.loading = 'eager'; });
+  await Promise.all([...document.images].map(wait));
+  for (let i = 0; i < 2; i++) {  // retry any image the local test server dropped
+    const broken = [...document.images].filter(img => img.currentSrc && !img.naturalWidth);
+    if (!broken.length) break;
+    broken.forEach(img => { const s = img.src; img.src = ''; img.src = s; });
+    await Promise.all(broken.map(wait));
+  }
+}"""
+
+
+def load_baseline(ctx):
+    f = ctx.root / "tools" / "compare-baseline.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
 def run_compare(ctx, pages):
     try:
         from playwright.sync_api import sync_playwright
@@ -313,6 +336,8 @@ def run_compare(ctx, pages):
                     try:
                         pg = browser.new_page(viewport={"width": w, "height": 900})
                         pg.goto(base + page["path"], wait_until="load", timeout=60000)
+                        # lazy images below the fold never load in a full-page shot; load them all first
+                        pg.evaluate(LOAD_ALL_IMAGES)
                         pg.evaluate("document.fonts.ready")
                         pg.wait_for_timeout(300)
                         pg.screenshot(path=str(png), full_page=True)
@@ -333,18 +358,25 @@ def run_compare(ctx, pages):
             browser.close()
     finally:
         srv.shutdown()
+    base_scores = load_baseline(ctx)
     lines = [
         "# Compare report",
         "",
         "Pixel difference is the share of pixels that differ by more than 32/255 (gray) over the top rows both",
-        "screenshots have in common. Lower is closer. Full-page height differences are shown in the size columns.",
-        "Left side of each side-by-side image is the live reference, right side is the rebuild.",
+        "screenshots have in common (side-by-side images stop at 4000 px). Lower is closer. Full-page height",
+        "differences are shown in the size columns. Left side of each side-by-side image is the live reference,",
+        "right side is the rebuild. \"Before\" is the score before the NL.10 fidelity pass (tools/compare-baseline.json).",
         "",
-        "| page | width | pixel difference | reference size | rebuild size | side by side |",
-        "|---|---|---|---|---|---|",
+        "| page | width | before | after | reference size | rebuild size | side by side |",
+        "|---|---|---|---|---|---|---|",
     ]
     for slug, w, score, rs, ss in rows:
-        lines.append(f"| {slug} | {w} | {score} | {rs} | {ss} | [{slug}-{w}-side.png]({slug}-{w}-side.png) |")
+        b = base_scores.get(f"{slug}-{w}")
+        before = f"{b:.1f}%" if isinstance(b, (int, float)) else ""
+        lines.append(f"| {slug} | {w} | {before} | {score} | {rs} | {ss} | [{slug}-{w}-side.png]({slug}-{w}-side.png) |")
+    notes = ctx.root / "tools" / "compare-notes.md"
+    if notes.is_file():
+        lines += ["", notes.read_text(encoding="utf-8").rstrip("\n")]
     (out_dir / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"compare report: {(out_dir / 'report.md').relative_to(ctx.root)} ({len(rows)} rows)")
     return fails
