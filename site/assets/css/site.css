@@ -1,0 +1,121 @@
+/* Hacienda Villejé - hand-written rebuild of the Stockholm theme shell.
+   Shared parts only: header, side menu, mobile menu, footer, back-to-top. */
+:root{--purple:#9f0056;--accent:#ab206b;--dark:#393939;--grey:#8d8d8d;--text:#606060;--bg:#f5f5f5}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Raleway',sans-serif;font-size:15px;line-height:23px;color:var(--text);font-weight:400;background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+img{border:0;max-width:100%}
+button{font:inherit;background:none;border:0;padding:0;cursor:pointer;color:inherit}
+button:focus:not(:focus-visible){outline:none}
+
+.wrapper{position:relative;left:0;z-index:1000;background:var(--bg);transition:left .33s cubic-bezier(.694,.0482,.335,1)}
+.content{position:relative;z-index:100;background:var(--bg);min-height:60vh}
+.content_top_margin{margin-top:75px}
+.container_inner{position:relative;width:1100px;margin:0 auto}
+
+/* ---------- header ---------- */
+.page_header{position:fixed;top:0;left:0;width:100%;height:75px;z-index:110;transition:left .33s cubic-bezier(.694,.0482,.335,1)}
+.header_bottom{height:75px;padding:0 45px;background:var(--purple);transition:all .2s ease}
+.hdr-t20 .header_bottom{background:rgba(255,255,255,.2)}
+.hdr-t50 .header_bottom{background:rgba(255,255,255,.5)}
+.header_bottom .container_inner{height:75px}
+.header_inner_left{position:absolute;left:0;top:0;height:75px}
+.logo_wrapper{height:75px;transition:height .2s ease}
+.q_logo{display:block;height:100%}
+.q_logo img{display:block;height:100%;width:auto;max-width:none}
+.header_inner_right{float:right;height:75px;width:77px;position:relative;z-index:100}
+.side_menu_button_link{display:block;height:100%;width:100%;padding:0 12px;text-align:right;color:var(--dark);line-height:75px;transition:color .3s ease}
+.side_menu_button_link svg{vertical-align:middle;width:14px;height:12px}
+.side_menu_button_link:hover,.mobile_menu_button:hover{color:#e6ae48}
+.mobile_menu_button{display:none;color:var(--dark);transition:color .3s ease}
+.mobile_menu_button svg{width:12px;height:11px;vertical-align:middle}
+.main_menu{float:right;position:relative;z-index:100}
+.main_menu li{float:left}
+.main_menu a{display:inline-block;padding:0 24px;line-height:75px;color:#000;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:color .2s ease}
+.main_menu a:hover,.main_menu li.active>a{color:var(--accent)}
+.mobile_menu{display:none}
+
+/* header after scrolling (desktop) */
+@media (min-width:1001px){
+  .page_header.scrolled,.page_header.scrolled .header_bottom,.page_header.scrolled .header_bottom .container_inner,.page_header.scrolled .header_inner_left,.page_header.scrolled .logo_wrapper,.page_header.scrolled .header_inner_right{height:50px}
+  .page_header.scrolled .header_bottom{background:#fff!important;box-shadow:0 1px 3px rgba(0,0,0,.11)}
+  .page_header.scrolled .main_menu a,.page_header.scrolled .side_menu_button_link{line-height:50px}
+  .page_header.scrolled .main_menu a:hover,.page_header.scrolled .main_menu li.active>a{color:var(--accent)}
+}
+
+/* ---------- side menu ---------- */
+.side_menu{position:fixed;top:0;right:-270px;width:270px;height:100%;padding:30px;background:var(--dark);overflow:hidden;z-index:90;transition:right .33s cubic-bezier(.694,.0482,.335,1)}
+.side_menu h4{margin:0 0 15px;color:#fff;font-size:13px;line-height:20px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.side_menu .widget{margin:0 0 30px}
+.side_menu li{margin:0 0 7px;font-family:'Crete Round',sans-serif;font-size:14px;font-style:italic;line-height:23px}
+.side_menu li:last-child{margin:0}
+.side_menu a{color:var(--grey);transition:color .3s ease-in-out}
+.side_menu a:hover{color:#fff}
+.close_side_menu{position:absolute;top:29px;right:25px;width:13px;height:13px;background:url(../img/close_side_menu.png) no-repeat;background-size:13px 13px;z-index:1000;transition:all .5s ease}
+.close_side_menu:hover{transform:rotate(180deg)}
+.side-open .side_menu{right:0}
+.side-open .wrapper,.side-open .page_header,.side-open.js-uncover .site_footer{left:-270px}
+.side-open{overflow:hidden}
+
+/* ---------- footer ---------- */
+.site_footer{position:relative;width:100%;z-index:99}
+.js-uncover .site_footer{position:fixed;left:0;bottom:0;transition:left .33s cubic-bezier(.694,.0482,.335,1)}
+.footer_top_holder{background:var(--dark)}
+.footer_top{padding:82px 0 76px}
+.footer_cols{display:flex;width:1100px;margin:0 auto}
+.footer_col{width:275px;min-height:453px;font-size:15px;color:#a2a2a2}
+.footer_col+.footer_col{border-left:1px solid #484848;padding-left:30px}
+.footer_col.column4{padding-left:35px}
+.footer_col a{color:#a2a2a2}
+.footer_col a:hover{color:#fff}
+.footer_col h4{margin:0 0 15px;color:#fff;font-size:13px;line-height:20px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.footer_logo{display:block;margin:0;width:245px;height:180px}
+.footer_separator{height:2px;margin:27px 0 10px}
+.social{display:inline-block;margin:0 14px 14px 0}
+.social a svg{width:17px;height:17px}
+.social:first-of-type a svg{width:22px;height:22px}
+.social a{display:flex;align-items:center;justify-content:center;width:35px;height:35px;border-radius:50%;background:#fff;color:var(--dark);transition:all .2s ease}
+.social a:hover{background:#e6ae48;color:var(--dark)}
+
+/* ---------- back to top ---------- */
+#back_to_top{position:fixed;right:25px;bottom:65px;z-index:10000;opacity:0;visibility:hidden;transition:opacity .3s ease-in-out}
+#back_to_top.on{opacity:1;visibility:visible}
+#back_to_top span{display:block;width:46px;height:46px;background:var(--accent);transition:background-color .3s ease-in-out}
+#back_to_top span::before{content:"";display:block;width:8px;height:8px;margin:20px auto 0;border-left:1px solid #fff;border-top:1px solid #fff;transform:rotate(45deg)}
+#back_to_top:hover span{background:#f2a307}
+
+/* ---------- tablet and phone ---------- */
+@media (max-width:1000px){
+  .page_header{position:relative;height:auto}
+  .header_bottom{height:auto;padding:0 15px}
+  .hdr-solid .header_bottom{background:var(--purple)}
+  .header_bottom .container_inner{width:auto;height:100px}
+  .header_inner_left{position:static;height:100px}
+  .logo_wrapper{height:100px;text-align:center}
+  .q_logo{display:inline-block}
+  .mobile_menu_button{display:block;position:absolute;left:0;top:0;height:100px;width:19px;z-index:50}
+  .header_inner_right{position:absolute;right:0;top:0;height:100px;width:auto}
+  .side_menu_button_link{padding:0 0 0 5px;line-height:100px;width:auto}
+  .main_menu{display:none}
+  .header_bottom .container_inner{margin:0}
+  .mobile_menu{display:none;padding:0 15px}
+  .hdr-solid .mobile_menu{background:var(--purple)}
+  .mobile_menu.open{display:block}
+  .mobile_menu ul{background:#fff}
+  .mobile_menu li{border-bottom:1px solid #eaeaea}
+  .mobile_menu li:last-child{border:0}
+  .mobile_menu a{display:block;padding:9px 0;font-size:13px;line-height:17px;color:var(--grey)}
+  .mobile_menu li.active>a,.mobile_menu a:hover{color:var(--accent)}
+  .content_top_margin{margin-top:0}
+  .container_inner{width:auto;margin:0 25px}
+  .footer_cols{display:block;width:auto}
+  .footer_col,.footer_col+.footer_col,.footer_col.column4{width:auto;min-height:0;border:0;padding:0 15px;margin:0 0 25px}
+  .footer_top{padding:82px 0 76px}
+  .js-uncover .site_footer{position:relative}
+}
+@media (min-width:481px) and (max-width:1000px){
+  .header_bottom{padding:0 45px}
+  .side_menu_button_link{padding-right:12px}
+}

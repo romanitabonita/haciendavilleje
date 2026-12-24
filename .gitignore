@@ -6,3 +6,5 @@ _archive/uploads-mirror/
 _reference/screenshots/
 _reference/compare/
 _reference/mirror/
+_reference/compare/*.png
+__pycache__/
