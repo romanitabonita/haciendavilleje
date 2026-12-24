@@ -1,8 +1,8 @@
 /* Hacienda Villejé - blog pages: single posts, category listings, the Sugerencias card grid, sidebar. */
 /* title band (same as /contacto/) */
-.hv-title{display:flex;align-items:center;height:280px;background-color:#5d5d5d;background-repeat:no-repeat;background-position:center top;background-size:1920px auto}
+.hv-title{display:flex;align-items:center;height:280px;background-color:#5d5d5d;background-repeat:no-repeat;background-position:center -60px;background-size:1920px auto}
 .hv-title h1{margin:0;font-size:54px;line-height:1.25;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:#fff;text-shadow:1px 1px 2px rgba(0,0,0,.4)}
-@media (max-width:1000px){.hv-title{height:22.66vw;background-size:cover}.hv-title h1{font-size:38px}}
+@media (max-width:1000px){.hv-title{height:22.66vw;background-size:cover;background-position:center top}.hv-title h1{font-size:38px}}
 @media (max-width:768px){.hv-title h1{font-size:30px}}
 @media (max-width:600px){.hv-title h1{font-size:24px;letter-spacing:2px}}
 @media (max-width:480px){.hv-title h1{font-size:18px}}
