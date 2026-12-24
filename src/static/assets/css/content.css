@@ -1,0 +1,13 @@
+/* Hacienda Villejé - shared main-content pieces: grid container widths (Stockholm breakpoints) and the qbutton. */
+.hv-container{width:1100px;margin:0 auto}
+@media (max-width:1200px){.hv-container{width:950px}}
+@media (max-width:1000px){.hv-container{width:768px}}
+@media (max-width:768px){.hv-container{width:600px}}
+@media (max-width:600px){.hv-container{width:420px}}
+@media (max-width:480px){.hv-container{width:300px}}
+@media (max-width:350px){.hv-container{width:95%}}
+
+
+/* shared button (Stockholm qbutton) */
+.hv-btn{display:inline-block;height:41px;padding:0 22px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-family:'Raleway',sans-serif;font-size:11px;font-weight:800;line-height:37px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .3s ease-in-out,border-color .3s ease-in-out,color .3s ease-in-out}
+.hv-btn:hover,.hv-btn:focus-visible{background:#393939;border-color:#393939;color:#fff}

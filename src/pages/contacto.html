@@ -1,1 +1,53 @@
-<!-- placeholder: main content comes in a later task -->
+<link rel="stylesheet" href="/assets/css/content.css">
+<link rel="stylesheet" href="/assets/css/contacto.css">
+<div class="hv-title" style="background-image:url(/wp-content/uploads/2014/12/0156-homepage-1920x845-blurred.jpg)">
+  <div class="hv-container"><h1><span>Contacto</span></h1></div>
+</div>
+
+<section class="hv-info">
+  <div class="hv-container">
+    <div class="hv-info__cols">
+      <div class="hv-info__col">
+        <span class="hv-info__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M12 21.5s-6.5-6.6-6.5-11.6a6.5 6.5 0 0 1 13 0c0 5-6.5 11.6-6.5 11.6z"/><circle cx="12" cy="9.8" r="2.4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span>
+        <div class="hv-info__text">
+          <h4>DIRECCIÓN</h4>
+          <p>Hacienda Villejé s/n, Mavoro, Municipio de Jocotitlán,c.p. 50730. Estado de México.MÉXICO</p><a class="hv-info__link" href="https://www.google.com/maps/place/Ex+Hacienda+San+Jose+Villeje/@19.697264,-99.842334,10z/data=!4m2!3m1!1s0x85d25e396fa18347:0x6cecadf29b4c8fcc" target="_blank" rel="noopener">VER MAPA</a>
+        </div>
+      </div>
+      <div class="hv-info__col">
+        <span class="hv-info__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
+        <div class="hv-info__text">
+          <h4>TELÉFONO DE CONTACTO</h4>
+          <p>CEL: <a href="tel:+527121307354">(712) 130-7354</a>, DIRECTO: <a href="tel:+527121220591">(712) 122-0591</a></p>
+        </div>
+      </div>
+      <div class="hv-info__col">
+        <span class="hv-info__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M2.5 5.5h19v13h-19z M2.5 5.5l9.5 8 9.5-8 M2.5 18.5l7-6.2 M21.5 18.5l-7-6.2"/></svg></span>
+        <div class="hv-info__text">
+          <h4>E-MAIL</h4>
+          <p><a href="mailto:informacion@haciendavilleje.com">informacion@haciendavilleje.com</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="hv-quote"><img src="/wp-content/uploads/2014/12/solicita-una-cotizacion.png" width="961" height="100" alt="Solicita una cotización sin compromiso"></div>
+
+<section class="hv-container hv-contact">
+  <div class="hv-contact__head">
+    <h4>We'd like to hear from you</h4>
+    <h2>Tell us about your plans</h2>
+  </div>
+  <form class="hv-form" id="contact-form" action="/api/contact" method="post">
+    <div class="hv-form__row">
+      <input type="text" name="fname" id="fname" placeholder="Nombre *" aria-label="Nombre" autocomplete="given-name" required>
+      <input type="text" name="lname" id="lname" placeholder="Apellidos *" aria-label="Apellidos" autocomplete="family-name" required>
+    </div>
+    <div class="hv-form__row">
+      <input type="email" name="email" id="email" placeholder="Correo electrónico *" aria-label="Correo electrónico" autocomplete="email" required>
+      <input type="text" name="website" id="website" placeholder="Cupón de descuento" aria-label="Cupón de descuento">
+    </div>
+    <textarea name="message" id="message" rows="10" placeholder="Mensaje" aria-label="Mensaje"></textarea>
+    <input class="hv-btn" type="submit" value="Enviar">
+  </form>
+</section>

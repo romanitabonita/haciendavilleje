@@ -26,11 +26,29 @@ a bullet like `- drop: "text"` removes that text from the live reference before 
 
 ## /
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt: hero slider, the three intro columns, the filterable portfolio grid with VER MÁS OPCIONES, and the four feature cards (La casita de muñecas, Entretenimiento para todos, ¡Música maestro!, La historia de la hacienda Villejé). Page styles in `/assets/css/content.css`, `/assets/css/slider.css` and `/assets/css/home.css`; behavior in `/assets/js/slider.js` and `/assets/js/portfolio-filter.js`.
+
+- Portfolio grid, broken image fixed (NL.3): the Boda Religiosa card pointed to `0131-16097-Nuestra-boda–-blog-800x600.jpg` through the Jetpack photon CDN, which failed, so the card showed a broken-image icon and an empty slot. It now uses the original 550x550 crop from the upload archive (`2014/09/0131-16097-Nuestra-boda–-blog-800x600-550x550.jpg`).
+- Portfolio grid, empty slot fixed (NL.3): the live grid also carried three empty "filler" boxes and was 1270 px wide inside a 1280 px window, so the third card was clipped at the right edge. The rebuild is a plain three-column grid with 25 px on both sides (two columns on tablets, one on phones); the cards are about 410 px square at 1280 instead of 423 px.
+- Hero slider, third slide image fixed: `0068-homepage-1920x8451.jpg` returned 404 on the live www host; the same file from the upload archive is used.
+- Hero slider "Más información" buttons pointed to old `?portfolio_page=bodas-2`, `xv-anos` and `fashionevents` URLs that no longer exist. They now link to /portfolio_page/boda_religiosa/ (Celebraciones inolvidables), /portfolio_page/quinceanera/ (Fiestas familiares) and /portfolio_page/noche_de_gala/ (Eventos profesionales).
+- Hero slider is a small crossfade slider (6 s autoplay, arrows, dots, swipe; autoplay off with reduced motion) instead of the Qode carousel; the skrollr parallax and the fade-on-scroll of the slide text are not rebuilt.
+- Portfolio filter is a small script (buttons that show or hide cards) instead of isotope/mixitup. Choosing "eventos profesionales", which has no cards, shows the line "No hay opciones en esta categoría." (hidden otherwise) instead of an empty area.
+- VER MÁS OPCIONES is a plain link to /page/2/ (the live button loaded page 2 by AJAX); its hidden loading label is dropped.
+- drop: "Espere por favor..."
+- Feature cards link to the posts with root-relative paths; the card images are the original 550x498 crops instead of the Jetpack CDN copies.
+- The four empty spacer rows and the trailing empty rows are kept as spacing (92 px and 23 px), not as empty paragraphs.
 
 ## /contacto/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt: title band, the three contact columns (address with VER MAPA, phones, e-mail), the "solicita una cotización" image and the contact form with the same fields (fname, lname, email, website, message, Enviar). Page styles in `/assets/css/content.css` and `/assets/css/contacto.css`.
+
+- Google Maps embed dropped (NL.3): it errored on the live site ("This page can't load Google Maps correctly", no API key) and showed the wrong region. The plain VER MAPA link in the DIRECCIÓN column, to the same Google Maps place, stays as the way to the map; no static map image is added (it would need a Maps API key).
+- drop: "Keyboard shortcuts Map data ©2026 Google Map data ©2026 Google Terms Report a map error This page can't load Google Maps correctly. Do you own this website? OK"
+- VER MAPA link fixed: the live URL had a space and a positive longitude (`@19.697264, 99.842334`); it is now `@19.697264,-99.842334`, same place id.
+- Contact form: `action="/api/contact" method="post"`. Delivery is not wired yet (the Vercel function comes in NL.9), so submitting it today goes nowhere useful. Name, last name and e-mail are marked required and the e-mail field is `type="email"`; each field has an accessible name (aria-label). The theme's AJAX submit script is not included.
+- Phone numbers and the e-mail address are now tap-to-call (`tel:`) and `mailto:` links; the text is unchanged.
+- The "solicita una cotización" image is the original upload instead of the Jetpack CDN copy, and gets a real alt text.
 
 ## /entretenimiento/
 
@@ -38,7 +56,11 @@ Main content not built yet (placeholder page with the shared header, side menu a
 
 ## /galeria-lugares-con-encanto/
 
-Main content not built yet (placeholder page with the shared header, side menu and footer only).
+Main content rebuilt: the full-screen slider with the four photos (Fuente de la Hacienda Villeje, Plaza de la fuente, Portón de entrada, Capilla de San José), using the original full-size uploads, dark dots and arrows as on the live page.
+
+- WordPress comment form dropped: it posted to `wp-comments-post.php` with Akismet and a "subscribe" checkbox, which a static site cannot handle. The page is the slider only.
+- drop: "Publicar un comentario Recibir un email con cada nueva entrada. Este sitio usa Akismet para reducir el spam. Aprende cómo se procesan los datos de tus comentarios."
+- Slider height is the window height on desktop and the window height minus 94 px under the 100 px mobile header, as measured on the live page; crossfade instead of the Qode carousel.
 
 ## /historia_de_la_hacienda/
 

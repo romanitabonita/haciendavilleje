@@ -1,0 +1,41 @@
+/* Hacienda Villejé - /contacto/ main content. */
+/* title band */
+.hv-title{display:flex;align-items:center;height:280px;background-color:#5d5d5d;background-repeat:no-repeat;background-position:center top;background-size:1920px auto}
+.hv-title h1{margin:0;font-size:54px;line-height:1.25;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:#fff;text-shadow:1px 1px 2px rgba(0,0,0,.4)}
+@media (max-width:1000px){.hv-title{height:22.66vw;background-size:cover}.hv-title h1{font-size:38px}}
+@media (max-width:768px){.hv-title h1{font-size:30px}}
+@media (max-width:600px){.hv-title h1{font-size:24px;letter-spacing:2px}}
+@media (max-width:480px){.hv-title h1{font-size:18px}}
+
+/* contact info: three icon columns on white */
+.hv-info{padding:100px 0 90px;background:#fff}
+.hv-info__cols{display:flex;margin:0 -15px}
+.hv-info__col{position:relative;flex:1 1 0;min-width:0;padding:0 15px}
+.hv-info__icon{position:absolute;left:15px;top:0;display:flex;align-items:center;justify-content:center;width:65px;height:65px;border-radius:50%;background:var(--accent);color:#fff}
+.hv-info__text{min-height:65px;padding:0 0 18px 100px}
+.hv-info h4{margin:0 0 14.3px;font-size:13px;line-height:20px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#393939}
+.hv-info p{margin:0;overflow-wrap:anywhere;font-family:'Open Sans',sans-serif;font-size:15px;line-height:23px;color:var(--text)}
+.hv-info p a{color:inherit}
+.hv-info p a:hover{color:var(--accent)}
+.hv-info__link{display:inline-block;margin-top:18px;font-size:15px;line-height:23px;color:var(--accent)}
+.hv-info__link:hover{color:#393939}
+@media (max-width:767px){.hv-info__cols{display:block}}
+
+.hv-quote{background:#fff;text-align:center;line-height:0}
+.hv-quote img{display:inline-block;width:961px;max-width:100%;height:auto}
+
+/* form */
+.hv-contact{margin-top:75px;margin-bottom:80px}
+.hv-contact__head{padding:0 0 40px}
+.hv-contact h4{margin:0 0 20px;font-size:13px;line-height:20px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#8b8b8b}
+.hv-contact h2{margin:0;font-size:40px;line-height:48px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#393939}
+@media (max-width:768px){.hv-contact h2{font-size:30px;line-height:36px}}
+@media (max-width:480px){.hv-contact h2{font-size:22px;line-height:26.4px}}
+.hv-form__row{display:flex;gap:20px}
+.hv-form__row input{flex:1 1 0;min-width:0}
+.hv-form input[type=text],.hv-form input[type=email],.hv-form textarea{display:block;width:100%;margin:0 0 15px;padding:10px 17px;border:1px solid transparent;border-radius:0;background:#fff;color:#8d8d8d;font-family:'Raleway',sans-serif;font-size:15px;line-height:18px;outline:0;-webkit-appearance:none;appearance:none}
+.hv-form textarea{height:202px;resize:none}
+.hv-form input:focus,.hv-form textarea:focus{border-color:#d6d6d6;color:#393939}
+.hv-form ::placeholder{color:#8d8d8d;opacity:1}
+.hv-form .hv-btn{margin-top:6px;-webkit-appearance:none;appearance:none;border-radius:0}
+@media (max-width:600px){.hv-form__row{display:block}}

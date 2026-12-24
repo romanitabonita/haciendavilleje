@@ -1,0 +1,50 @@
+/* Hacienda Villejé - full-width image slider (home hero, gallery). Replaces the Qode q_slider carousel. */
+.hv-slider{position:relative;overflow:hidden;background:#393939;color:#fff}
+.hv-slider--home{height:600px}
+.hv-slider--full{height:100vh;min-height:420px}
+@media (min-width:1001px){.hv-slider--home{height:min(600px,37.5vw)}}
+@media (max-width:1000px){.hv-slider--full{height:calc(100vh - 94px)}}
+.hv-slider__track{position:absolute;inset:0}
+.hv-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s linear .9s}
+.hv-slide.is-active{opacity:1;visibility:visible;z-index:1;transition:opacity .9s ease}
+.hv-slide>img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center}
+.hv-slide__frame{position:absolute;inset:0;width:1100px;max-width:100%;margin:0 auto}
+.hv-slide__content{position:absolute;top:0;bottom:0;left:0;width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 10%}
+.hv-slide__content--left{align-items:flex-start;text-align:left;padding:0 18% 0 2%}
+.hv-slide__content--half{align-items:flex-start;text-align:left;padding:0 0 0 50%}
+.hv-slide__title{margin:0 0 14px;font-size:64px;line-height:64px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#fff;text-shadow:1px 1px 2px rgba(0,0,0,.4)}
+.hv-slide__text{margin:0;font-family:'Crete Round',serif;font-style:italic;font-weight:400;font-size:28px;line-height:36px;color:#fff;text-shadow:1px 1px 2px rgba(0,0,0,.4)}
+.hv-slide__buttons .hv-btn{margin-top:30px}
+@media (min-width:1441px){
+  .hv-slider--home .hv-slide__content{bottom:auto;top:15%}
+}
+@media (max-width:1000px){
+  .hv-slide__frame{width:600px}
+  .hv-slide__title{font-size:46.4px;line-height:51px}
+  .hv-slide__text{font-size:22px;line-height:28px}
+  .hv-slide__content--half{padding-left:30%}
+}
+@media (max-width:768px){.hv-slide__frame{width:80%}.hv-slide__content{padding:0}.hv-slide__content--half{padding-left:0}}
+@media (max-width:600px){
+  .hv-slide__title{font-size:40px;line-height:36px}
+  .hv-slide__text{font-size:18px;line-height:24px}
+}
+
+/* arrows: grey squares at mid height (hidden on phones, as live) */
+.hv-slider__nav{position:absolute;top:50%;z-index:5;width:50px;height:50px;margin-top:-25px;background:#a6a6a6;color:#fff;transition:background-color .3s ease-in-out}
+.hv-slider__nav:hover,.hv-slider__nav:focus-visible{background:#393939}
+.hv-slider__nav--prev{left:0}
+.hv-slider__nav--next{right:0}
+.hv-slider__nav::before{content:"";position:absolute;top:50%;left:50%;width:7px;height:7px;border-left:2px solid #fff;border-bottom:2px solid #fff}
+.hv-slider__nav--prev::before{transform:translate(-30%,-50%) rotate(45deg)}
+.hv-slider__nav--next::before{transform:translate(-70%,-50%) rotate(-135deg)}
+@media (max-width:600px){.hv-slider__nav{display:none}}
+
+/* dots */
+.hv-slider__dots{position:absolute;left:0;right:0;bottom:24px;z-index:5;text-align:center;line-height:0}
+.hv-slider__dots button{display:inline-block;width:8px;height:8px;margin:0 3px;border-radius:10px;background:#fff;opacity:.4;transition:opacity .3s ease-in-out}
+.hv-slider__dots button.is-active{opacity:1}
+.hv-slider--dark .hv-slider__dots button{background:#000}
+@media (prefers-reduced-motion:reduce){.hv-slide,.hv-slide.is-active{transition:none}}
+
+@media (max-width:600px){.hv-slide__buttons .hv-btn{height:36px;line-height:32px}}

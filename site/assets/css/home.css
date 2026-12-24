@@ -1,0 +1,59 @@
+/* Hacienda Villejé - home page (/) main content. */
+
+/* intro: three columns */
+.hv-intro{padding:75px 0 35px;margin:0 0 92px;background:var(--bg);overflow:hidden}
+.hv-intro__cols{display:flex;margin:0 -15px}
+.hv-intro__col{flex:1 1 0;min-width:0;padding:0 15px}
+.hv-intro h6{margin:0 0 7px;font-family:'Crete Round',serif;font-size:14px;line-height:22px;font-style:italic;font-weight:400;color:var(--accent)}
+.hv-intro h5{margin:0 0 22px;font-size:18px;line-height:26px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#393939}
+.hv-intro p{margin:0 0 42px;font-family:'Open Sans',sans-serif;font-size:15px;line-height:23px;color:var(--text)}
+@media (max-width:767px){.hv-intro__cols{display:block}}
+
+/* portfolio: filter, square grid, load more */
+.hv-portfolio{padding:0 25px}
+.hv-filter{display:flex;flex-wrap:wrap;margin:0 0 36px;line-height:23px}
+.hv-filter{padding-bottom:6px}
+.hv-filter li{margin:0;padding:0;min-height:24.6px}
+.hv-filter button{position:relative;display:inline-block;padding:0 25px;font-size:12px;font-weight:600;line-height:23px;letter-spacing:1px;text-transform:uppercase;color:#a6a6a6;transition:color .3s ease-in-out}
+.hv-filter button::after{content:"|";position:absolute;right:0;top:0;width:1px;color:#a6a6a6}
+.hv-filter li:first-child button{padding-left:0}
+.hv-filter li:last-child button{padding-right:0}
+.hv-filter li:last-child button::after{content:none}
+.hv-filter button.is-current,.hv-filter button:hover,.hv-filter button:focus-visible{color:var(--accent)}
+@media (max-width:1000px){.hv-filter button{padding:0 13px}}
+@media (max-width:600px){.hv-filter button{padding:0 10px}}
+
+.hv-projects{display:grid;grid-template-columns:repeat(3,1fr)}
+.hv-project{position:relative;overflow:hidden}
+.hv-project[hidden]{display:none}
+.hv-project a{position:relative;display:block;aspect-ratio:1/1;color:#fff}
+.hv-project img{display:block;width:100%;height:100%;object-fit:cover}
+.hv-project__shader{position:absolute;inset:0;background:var(--accent);opacity:0;transition:opacity .3s ease-in-out}
+.hv-project__text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:25px 30px;text-align:center;opacity:0;transition:opacity .3s ease-in-out}
+.hv-project__title{margin:0;font-size:30px;line-height:46px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff}
+.hv-project__cat{display:block;margin:0 0 6px;font-family:'Crete Round',serif;font-size:14px;line-height:22px;font-style:italic;color:#fff}
+.hv-project a:hover .hv-project__shader,.hv-project a:focus-visible .hv-project__shader{opacity:.9}
+.hv-project a:hover .hv-project__text,.hv-project a:focus-visible .hv-project__text{opacity:1}
+.hv-projects__empty{margin:0;padding:40px 0;text-align:center;font-family:'Open Sans',sans-serif}
+.hv-paging{margin:32px 0 0;text-align:center}
+@media (max-width:1000px){.hv-projects{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.hv-projects{grid-template-columns:1fr}}
+
+/* latest posts: four boxes */
+.hv-posts{padding:30px 0 0;margin:0 0 23px}
+.hv-posts__list{display:flex;flex-wrap:wrap;align-items:flex-start;gap:0 2%}
+.hv-post{width:23.5%;margin:0}
+.hv-post__image{position:relative;display:block}
+.hv-post__image img{display:block;width:100%;height:auto}
+.hv-post__overlay{position:absolute;inset:0;background:var(--accent);opacity:0;transition:opacity .3s ease-in-out}
+.hv-post__overlay::before,.hv-post__overlay::after{content:"";position:absolute;top:50%;left:50%;background:#fff}
+.hv-post__overlay::before{width:30px;height:2px;margin:-1px 0 0 -15px}
+.hv-post__overlay::after{width:2px;height:30px;margin:-15px 0 0 -1px}
+.hv-post__image:hover .hv-post__overlay,.hv-post__image:focus-visible .hv-post__overlay{opacity:.8}
+.hv-post__box{padding:22px 25px 31px;background:#fff}
+.hv-post__title{margin:0;font-size:13px;line-height:20px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#8b8b8b}
+.hv-post__title a{color:#393939;transition:color .3s ease-in-out}
+.hv-post__title a:hover{color:var(--accent)}
+.hv-post__excerpt{margin:13px 0 19px;font-family:'Open Sans',sans-serif;font-size:15px;line-height:23px;color:var(--text)}
+@media (max-width:1000px){.hv-post{width:49%;margin-bottom:25px}}
+@media (max-width:600px){.hv-posts__list{display:block}.hv-post{width:auto}}

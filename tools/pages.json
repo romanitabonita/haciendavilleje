@@ -8,8 +8,7 @@
   ],
   "title": "Hacienda Villejé | El evento de tu vida",
   "description": "Bajo un aura colonial, los hermosos arcos y jardines de la hacienda Villejé transportan al visitante a un Mexico lleno de encanto y leyenda.",
-  "header": "t20",
-  "placeholder": true
+  "header": "t20"
  },
  {
   "path": "/contacto/",
@@ -20,8 +19,7 @@
   ],
   "title": "Hacienda Villejé | Contacto",
   "description": "Bajo un aura colonial, los hermosos arcos y jardines de la hacienda Villejé transportan al visitante a un Mexico lleno de encanto y leyenda.",
-  "header": "solid",
-  "placeholder": true
+  "header": "solid"
  },
  {
   "path": "/entretenimiento/",
@@ -45,8 +43,7 @@
   ],
   "title": "Hacienda Villejé | Galeria: Lugares con encanto",
   "description": "La Hacienda Villejé está repleta de lugares con un toque mágico y especial.",
-  "header": "t50",
-  "placeholder": true
+  "header": "t50"
  },
  {
   "path": "/historia_de_la_hacienda/",
