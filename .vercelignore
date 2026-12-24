@@ -1,0 +1,6 @@
+# Upload only the built site and Vercel config (archives and screenshots stay local)
+/*
+!site
+!vercel.json
+!api
+!package.json
