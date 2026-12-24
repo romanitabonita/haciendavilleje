@@ -6,7 +6,7 @@
   var last = 0;
   function cols() {
     var w = window.innerWidth;
-    return w <= 480 ? 1 : w <= 768 ? 2 : w <= 1100 ? 3 : 4;
+    return w <= 783 ? 1 : w <= 1000 ? 3 : w <= 1400 ? 4 : 5;
   }
   function layout() {
     var n = cols();
