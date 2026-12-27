@@ -10,3 +10,6 @@ _reference/compare/*.png
 __pycache__/
 .vercel
 .env*
+
+# owner step guides (contain private addresses; repo is public)
+guides-source/
