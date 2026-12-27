@@ -1,0 +1,6 @@
+{
+  "name": "haciendavilleje",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test api/contact.test.js" }
+}

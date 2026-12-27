@@ -40,3 +40,8 @@
 .hv-form .hv-btn{margin-top:6px;-webkit-appearance:none;appearance:none;border-radius:0}
 @media (max-width:600px){.hv-form__row{display:block}}
 @media (max-width:359px){.hv-info p{overflow-wrap:anywhere}}
+
+/* contact form: honeypot (hidden from people) and the send status line */
+.hv-form__hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.hv-form__status{margin:18px 0 0;font-family:'Open Sans',sans-serif;font-size:15px;line-height:23px;color:#393939}
+.hv-form__status.is-error{color:var(--accent)}

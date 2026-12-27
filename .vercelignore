@@ -4,3 +4,4 @@
 !vercel.json
 !api
 !package.json
+api/*.test.js

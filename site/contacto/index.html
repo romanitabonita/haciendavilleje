@@ -123,8 +123,11 @@
       <input type="text" name="website" id="website" placeholder="Cupón de descuento" aria-label="Cupón de descuento">
     </div>
     <textarea name="message" id="message" rows="10" placeholder="Mensaje" aria-label="Mensaje"></textarea>
+    <div class="hv-form__hp" aria-hidden="true"><input type="text" name="company" aria-label="Empresa" tabindex="-1" autocomplete="off"></div>
     <input class="hv-btn" type="submit" value="Enviar">
+    <p class="hv-form__status" id="contact-status" role="status" aria-live="polite" hidden></p>
   </form>
+  <script src="/assets/js/contact.js" defer></script>
 </section>
 </main>
   </div>
