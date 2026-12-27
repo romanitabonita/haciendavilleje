@@ -250,5 +250,5 @@ Main content rebuilt (NL.7): page 2 of the home blog listing. It is the home pag
 - Not redirected on purpose: /feed/ and `?p=` style links (out of scope).
 
 ## Owner tweaks (2026-12-26)
-- Navigation links turn white on hover (and the current page shows white) on the purple header bar; on the white bar after scrolling they stay magenta.
+- Navigation links turn white on hover (and the current page shows white) on pages with the purple header bar. Pages whose header sits over a photo (home, the four portfolio pages) and the white bar after scrolling keep magenta, since white would vanish there.
 - Homepage intro columns ("Organizamos", "Somos expertos en", "Abrimos nuestras puertas a") get a side gutter: 45px on desktop, 25px on tablet and phone.
