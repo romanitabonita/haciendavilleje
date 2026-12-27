@@ -34,7 +34,7 @@ button:focus:not(:focus-visible){outline:none}
 .main_menu{float:right;position:relative;z-index:100}
 .main_menu li{float:left}
 .main_menu a{display:inline-block;padding:0 24px;line-height:75px;color:#000;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:color .2s ease}
-.main_menu a:hover,.main_menu li.active>a{color:var(--accent)}
+.main_menu a:hover,.main_menu a:focus-visible,.main_menu li.active>a{color:#fff}
 .mobile_menu{display:none}
 
 /* header after scrolling (desktop) */

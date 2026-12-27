@@ -248,3 +248,7 @@ Main content rebuilt (NL.7): page 2 of the home blog listing. It is the home pag
 - /en/ redirects (permanent) to /entretenimiento/, as the live site does today.
 - /tag/historia/ and /tag/ninos/ (the two tag archives the live sidebar linked to) redirect to /category/sugerencias/, which lists every post, instead of returning 404.
 - Not redirected on purpose: /feed/ and `?p=` style links (out of scope).
+
+## Owner tweaks (2026-12-26)
+- Navigation links turn white on hover (and the current page shows white) on the purple header bar; on the white bar after scrolling they stay magenta.
+- Homepage intro columns ("Organizamos", "Somos expertos en", "Abrimos nuestras puertas a") get a side gutter: 45px on desktop, 25px on tablet and phone.

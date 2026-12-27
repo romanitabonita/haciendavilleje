@@ -1,12 +1,13 @@
 /* Hacienda Villejé - home page (/) main content. */
 
 /* intro: three columns */
-.hv-intro{padding:75px 0 35px;margin:0 0 92px;background:var(--bg);overflow:hidden}
+.hv-intro{padding:75px 45px 35px;margin:0 0 92px;background:var(--bg);overflow:hidden}
 .hv-intro__cols{display:flex;margin:0 -15px}
 .hv-intro__col{flex:1 1 0;min-width:0;padding:0 15px}
 .hv-intro h6{margin:0 0 7px;font-family:'Crete Round',serif;font-size:14px;line-height:22px;font-style:italic;font-weight:400;color:var(--accent)}
 .hv-intro h5{margin:0 0 22px;font-size:18px;line-height:26px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#393939}
 .hv-intro p{margin:0 0 42px;font-family:'Open Sans',sans-serif;font-size:15px;line-height:23px;color:var(--text)}
+@media (max-width:1000px){.hv-intro{padding-left:25px;padding-right:25px}}
 @media (max-width:767px){.hv-intro__cols{display:block}}
 
 /* portfolio: filter, square grid, load more */
